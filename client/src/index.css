@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zinc-950: #05070a; /* Deep Navy Black */
+  --color-zinc-900: #0f172a; /* Slate Navy */
+  --color-zinc-50: #f8fafc;  /* Soft Slate White */
+  --color-primary: #2563eb;  /* Royal Blue */
+}
+
+@layer base {
+  html {
+    @apply bg-zinc-50 text-zinc-900 transition-colors duration-300;
+  }
+
+  html.dark {
+    @apply bg-zinc-950 text-zinc-50;
+  }
+  
+  body {
+    @apply min-h-screen;
+  }
+}
